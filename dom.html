@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function change_name() {
+        var imgText = document.getElementById("myImg").alt;
+        if (imgText == "img1") {
+          document.getElementById("myImg").src = "img2.jpg";
+          document.getElementById("myImg").alt = "img2";
+          document.getElementById("myText").value = "Image 2";
+        } else {
+          document.getElementById("myImg").src = "img1.jpg";
+          document.getElementById("myImg").alt = "img1";
+          document.getElementById("myText").value = "Image 1";
+        }
+      }
+    </script>
+    <img
+      src="img1.jpg"
+      alt="img1"
+      id="myImg"
+      width="300px"
+      height="300px"
+    /><br />
+    <label>Image name: </label>
+    <input type="text" id="myText" value="Image 1" readonly />
+    <input type="button" value="Change Image" onclick="change_name()" />
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // To define the object type
+      function employee_info(name, age, experience) {
+        this.name = name;
+        this.age = age;
+        this.experience = experience;
+      }
+      var emp = new employee_info("Mary", "34", "5 years");
+
+      // Creates an object using new keyword
+      document.write(
+        "Name: " +
+          emp.name +
+          "<br>" +
+          "Age: " +
+          emp.age +
+          "<br>" +
+          "Experience: " +
+          emp.experience
+      );
+    </script>
+  </body>
+</html>
